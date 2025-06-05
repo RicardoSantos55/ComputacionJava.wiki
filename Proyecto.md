@@ -24,8 +24,7 @@
 
 ## Diagrama de flujo
 
-(Agregar aquí la imagen del diagrama de flujo como captura)
-
+![](https://lh3.googleusercontent.com/keep-bbsk/AFgXFlKBhdddvPRppV2nk_pOjaFwRufDiNC0iGVxdSY003SgRejWfMqcJgnX0dM5oUi1CFI3w6SMwVyw2lJ_YTG-XFpykuZrmiWzkHFe-3Fv7_Tn_OTKIsdXaw=s512)
 ## Descripción de clases
 
 **Main**  
