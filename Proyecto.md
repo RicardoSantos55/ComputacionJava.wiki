@@ -23,8 +23,9 @@
   - Controlador principal del programa
 
 ## Diagrama de flujo
+![1](https://github.com/user-attachments/assets/3ec989ca-4735-4421-8bce-4da7c5681bcc)
 
-![](https://lh3.googleusercontent.com/keep-bbsk/AFgXFlKBhdddvPRppV2nk_pOjaFwRufDiNC0iGVxdSY003SgRejWfMqcJgnX0dM5oUi1CFI3w6SMwVyw2lJ_YTG-XFpykuZrmiWzkHFe-3Fv7_Tn_OTKIsdXaw=s512)
+
 ## Descripción de clases
 
 **Main**  
